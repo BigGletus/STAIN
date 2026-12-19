@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterClass" format=3 uid="uid://t27m01cx5k5o"]
+
+[ext_resource type="Script" uid="uid://dwlbqfo22umyr" path="res://scene/entity/class/Specialization.gd" id="1_52p6p"]
+[ext_resource type="Resource" uid="uid://0bl462o53yo8" path="res://scene/entity/class/astromancer/attunements/solar/solar.tres" id="2_fc87c"]
+[ext_resource type="Resource" uid="uid://dk8oxit3qscvr" path="res://scene/entity/class/astromancer/attunements/twilight/twilight.tres" id="3_xt02y"]
+[ext_resource type="Resource" uid="uid://5s8vlvkygq" path="res://scene/entity/class/astromancer/attunements/lunar/lunar.tres" id="4_14nyw"]
+[ext_resource type="Script" uid="uid://c0uhl1300g0mb" path="res://scene/entity/class/CharacterClass.gd" id="5_kyjsi"]
+
+[resource]
+script = ExtResource("5_kyjsi")
+class_label = "Astral Mage"
+class_id = &"astromancer"
+class_specs = Array[ExtResource("1_52p6p")]([ExtResource("2_fc87c"), ExtResource("3_xt02y"), ExtResource("4_14nyw")])
+metadata/_custom_type_script = "uid://c0uhl1300g0mb"

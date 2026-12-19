@@ -7,7 +7,8 @@ extends Node
 var target_select: bool = false
 
 func _input(_event: InputEvent) -> void:
-	if not ParentEntity.is_player_controlled:
+	if not ParentEntity.is_player_owned:
+		print("Input controller applied to an NPC!")
 		return
 	
 	if Input.is_action_just_pressed("menu_character"):

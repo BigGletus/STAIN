@@ -1,7 +1,7 @@
 extends Node
 
-var current_hp = get_parent
+@onready var ParentEntity: Node = get_parent()
 
 func take_damage(damage: int) -> void:
-	current_hp -= damage
-	print(character_name + " took " + str(damage) + " damage!")
+	ParentEntity.current_hp -= damage
+	print(ParentEntity.character_name + " took " + str(damage) + " damage!")

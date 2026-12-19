@@ -24,6 +24,7 @@ config/icon="res://icon.svg"
 
 Global="*uid://kky3f2pmxmkl"
 Settings="*uid://byybmjr2dw24t"
+Messenger="*uid://c3758dxg126mr"
 
 [debug]
 

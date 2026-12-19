@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CharacterClass" format=3 uid="uid://ccct61x8g8u3c"]
+
+[ext_resource type="Script" uid="uid://dwlbqfo22umyr" path="res://scene/entity/class/Specialization.gd" id="1_ckp33"]
+[ext_resource type="Script" uid="uid://c0uhl1300g0mb" path="res://scene/entity/class/CharacterClass.gd" id="2_ut6e1"]
+
+[resource]
+script = ExtResource("2_ut6e1")
+class_label = "Outlander"
+class_id = &"outlander"
+metadata/_custom_type_script = "uid://c0uhl1300g0mb"

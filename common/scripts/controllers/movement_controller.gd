@@ -10,16 +10,16 @@ func move(dir: int) -> void:
 		match dir:
 			1: if !$right.is_colliding():
 				walk_send.emit(Vector2.RIGHT)
-				print("right")
+				#print("right")
 			2: if !$left.is_colliding():
 				walk_send.emit(Vector2.LEFT)
-				print("left")
+				#print("left")
 			3: if !$up.is_colliding():
 				walk_send.emit(Vector2.UP)
-				print("up")
+				#print("up")
 			4: if !$down.is_colliding():
 				walk_send.emit(Vector2.DOWN)
-				print("down")
+				#print("down")
 
 func move_true() -> void:
 	can_move = true

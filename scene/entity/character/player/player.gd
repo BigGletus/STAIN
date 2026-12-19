@@ -1,7 +1,5 @@
 extends Character
 
-const TILE_SIZE: int  = Global.TILE_SIZE
-
 var move_tween: Tween
 
 func _ready() -> void:

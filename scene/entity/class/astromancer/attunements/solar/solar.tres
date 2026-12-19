@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Specialization" format=3 uid="uid://0bl462o53yo8"]
+
+[ext_resource type="Script" uid="uid://dwlbqfo22umyr" path="res://scene/entity/class/Specialization.gd" id="1_fm2bi"]
+
+[resource]
+script = ExtResource("1_fm2bi")
+spec_label = "Solar"
+metadata/_custom_type_script = "uid://dwlbqfo22umyr"

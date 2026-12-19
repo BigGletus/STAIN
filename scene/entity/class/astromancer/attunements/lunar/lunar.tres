@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Specialization" format=3 uid="uid://5s8vlvkygq"]
+
+[ext_resource type="Script" uid="uid://dwlbqfo22umyr" path="res://scene/entity/class/Specialization.gd" id="1_cb3y4"]
+
+[resource]
+script = ExtResource("1_cb3y4")
+spec_label = "Lunar"
+metadata/_custom_type_script = "uid://dwlbqfo22umyr"

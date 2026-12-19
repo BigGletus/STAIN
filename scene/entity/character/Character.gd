@@ -3,12 +3,14 @@ class_name Character
 
 # Stats
 @export var character_name: String
+@export var character_class: CharacterClass
 @export var maximum_hp: int
 @export var current_hp: int
 @export var ability_list: Array[Ability]
 
 # Controllers
 @export var is_player_controlled: bool ## Whether or not the Character is currently being controlled by the player.
+@export var is_player_owned: bool ##Whether or not the Character is eligible for control by the player.
 @export var AbilityController: Node
 @export var InputController: Node
 @export var HealthController: Node

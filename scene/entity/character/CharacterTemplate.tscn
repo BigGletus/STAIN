@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://btg3nmaluwwiq"]
+
+[ext_resource type="PackedScene" uid="uid://2kph5ykmjexk" path="res://common/scripts/controllers/movement_controller.tscn" id="1_rdv22"]
+[ext_resource type="PackedScene" uid="uid://bnqrmmoeadsxc" path="res://common/scripts/controllers/ability_controller.tscn" id="2_tyagk"]
+
+[sub_resource type="GDScript" id="GDScript_3lqjx"]
+resource_name = "CharacterScript"
+script/source = "extends Character
+"
+
+[node name="CharacterName" type="Node2D" unique_id=553610765 node_paths=PackedStringArray("AbilityController", "MovementController")]
+script = SubResource("GDScript_3lqjx")
+AbilityController = NodePath("AbilityController")
+MovementController = NodePath("MovementController")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1495668506]
+
+[node name="MovementController" parent="." unique_id=2002066893 instance=ExtResource("1_rdv22")]
+
+[node name="AbilityController" parent="." unique_id=422214700 instance=ExtResource("2_tyagk")]

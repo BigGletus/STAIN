@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://b8xkcqe5gvqsa"]
+
+[ext_resource type="Texture2D" uid="uid://k2gf46jeguh0" path="res://assets/Free - Raven Fantasy Icons/Full Spritesheet/32x32.png" id="1_aklx7"]
+[ext_resource type="Texture2D" uid="uid://dlgwwsyiilycf" path="res://assets/32rogues/items.png" id="1_wuvj5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3lqjx"]
+atlas = ExtResource("1_aklx7")
+region = Rect2(448, 2016, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wuvj5"]
+atlas = ExtResource("1_aklx7")
+region = Rect2(320, 1984, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aklx7"]
+atlas = ExtResource("1_wuvj5")
+region = Rect2(256, 256, 32, 32)
+
+[node name="HUD" type="CanvasLayer" unique_id=1415130347]
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=113458489]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -214.0
+offset_top = -40.0
+offset_right = 214.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 10
+
+[node name="Ability0" type="Button" parent="GridContainer" unique_id=239667656]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_3lqjx")
+icon_alignment = 1
+
+[node name="Ability1" type="Button" parent="GridContainer" unique_id=103525634]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_wuvj5")
+icon_alignment = 1
+
+[node name="Ability2" type="Button" parent="GridContainer" unique_id=1313511057]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability3" type="Button" parent="GridContainer" unique_id=897425205]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability4" type="Button" parent="GridContainer" unique_id=1173131952]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability5" type="Button" parent="GridContainer" unique_id=1696637432]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability6" type="Button" parent="GridContainer" unique_id=2017865625]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability7" type="Button" parent="GridContainer" unique_id=2028299547]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability8" type="Button" parent="GridContainer" unique_id=593219996]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1
+
+[node name="Ability9" type="Button" parent="GridContainer" unique_id=584224475]
+custom_minimum_size = Vector2(32, 0)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+icon = SubResource("AtlasTexture_aklx7")
+icon_alignment = 1

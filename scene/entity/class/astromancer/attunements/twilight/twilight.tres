@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Specialization" format=3 uid="uid://dk8oxit3qscvr"]
+
+[ext_resource type="Script" uid="uid://dwlbqfo22umyr" path="res://scene/entity/class/Specialization.gd" id="1_r6qt0"]
+
+[resource]
+script = ExtResource("1_r6qt0")
+spec_label = "Twilight"
+metadata/_custom_type_script = "uid://dwlbqfo22umyr"
