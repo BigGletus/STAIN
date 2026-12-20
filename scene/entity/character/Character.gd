@@ -13,7 +13,7 @@ class_name Character
 @export var is_player_owned: bool ##Whether or not the Character is eligible for control by the player.
 @export var AbilityController: Node
 @export var InputController: Node
-@export var HealthController: Node
+#@export var HealthController: Node
 @export var MovementController: Node
 
 # Internals
